@@ -225,14 +225,5 @@ From the ML models, key risk predictors:
 - [ ] External data integration (credit scores, etc.)
 - [ ] Multi-product support (auto, health, life insurance)
 
-## 📝 License
-
-This project is open-source and available for educational and commercial use.
-
-## 👨‍💻 Author
-
-Built with Python, Streamlit, scikit-learn, and ❤️
-
----
 
 **Note**: This dashboard uses synthetic data for demonstration purposes. In production, integrate with real insurance databases and ensure compliance with data privacy regulations (GDPR, HIPAA, etc.).

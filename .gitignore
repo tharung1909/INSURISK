@@ -1,0 +1,8 @@
+venv/
+insurance_data.db
+risk_model.pkl
+cluster_model.pkl
+encoder.pkl
+scaler.pkl
+__pycache__/
+*.pyc
